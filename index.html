@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MD Kaisar | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- हेडर और नेविगेशन -->
+    <header>
+        <div class="logo">MD Kaisar 🚀</div>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+            <button id="themeToggle" class="toggle-btn">🌙 Mode</button>
+        </div>
+    </header>
+
+    <!-- हीरो सेक्शन -->
+    <section id="about" class="hero">
+        <div class="hero-content">
+            <h1>Hi, I am <span class="highlight">MD Kaisar</span></h1>
+            <p>AI-Assisted Frontend Developer & Digital Marketing Specialist</p>
+            <a href="#contact" class="btn">Work With Me</a>
+        </div>
+    </section>
+
+    <!-- स्किल्स सेक्शन -->
+    <section id="skills" class="skills-section">
+        <h2>My Skills</h2>
+        <div class="skills-grid">
+            <div class="skill-card">🌐 HTML5 & CSS3</div>
+            <div class="skill-card">💛 JavaScript (JS)</div>
+            <div class="skill-card">🤖 Prompt Engineering</div>
+            <div class="skill-card">📊 Digital Marketing</div>
+            <div class="skill-card">🎨 Canva Graphic Design</div>
+            <div class="skill-card">📝 WordPress Layout</div>
+        </div>
+    </section>
+
+    <!-- प्रोजेक्ट्स सेक्शन -->
+    <section id="projects" class="projects-section">
+        <h2>My Projects</h2>
+        <div class="projects-grid">
+            <div class="project-card">
+                <h3>AI Prompt Generator</h3>
+                <p>A dynamic web app built with JS to instantly generate high-converting marketing prompts.</p>
+                <span class="tech-tag">HTML</span> <span class="tech-tag">CSS</span> <span class="tech-tag">JS</span>
+            </div>
+            <div class="project-card">
+                <h3>Zolostays Mock Campaign</h3>
+                <p>A complete social media creative and ad copy strategy designed using Canva and Claude AI.</p>
+                <span class="tech-tag">Marketing</span> <span class="tech-tag">Canva</span> <span class="tech-tag">AI</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- कांटेक्ट फॉर्म -->
+    <section id="contact" class="contact-section">
+        <h2>Get In Touch</h2>
+        <form id="contactForm">
+            <input type="text" id="name" placeholder="Your Name" required>
+            <input type="email" id="email" placeholder="Your Email" required>
+            <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+    </section>
+
+    <!-- फुटर -->
+    <footer>
+        <p>&copy; 2026 MD Kaisar. All Rights Reserved.</p>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
